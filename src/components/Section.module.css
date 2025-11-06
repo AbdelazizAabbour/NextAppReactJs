@@ -1,0 +1,19 @@
+.section {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: #1b1b1b;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ffff;
+  font-size: 70px;
+}
+
+.section p {
+  margin-bottom: 2rem;
+  color: #ffffff;
+  font-size: 30px;
+}
+
